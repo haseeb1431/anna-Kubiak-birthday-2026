@@ -1,0 +1,224 @@
+/* =====================================================
+   The Two Month Exhibition — Custom Styles
+   Warm, minimal, gallery-like aesthetic
+   ===================================================== */
+
+/* --- Base & Typography --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    background-color: #faf8f5;
+    color: #2c2c2c;
+}
+
+/* --- Hide default Streamlit chrome --- */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* --- Main container padding --- */
+.block-container {
+    padding-top: 3rem;
+    padding-bottom: 4rem;
+    max-width: 860px;
+}
+
+/* --- Gallery title / hero --- */
+.gallery-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 0.25rem;
+}
+
+.gallery-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #8a7968;
+    margin-bottom: 1rem;
+}
+
+.gallery-intro-text {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.7;
+    max-width: 600px;
+}
+
+/* --- Section divider --- */
+.section-divider {
+    border: none;
+    border-top: 1px solid #e8e0d5;
+    margin: 2.5rem 0;
+}
+
+/* --- Section headers --- */
+.section-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #1a1a1a;
+    margin-bottom: 0.3rem;
+}
+
+.section-subtext {
+    font-size: 0.92rem;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 1.5rem;
+}
+
+/* --- Week cards --- */
+.week-card {
+    background: #fff;
+    border: 1px solid #ece8e1;
+    border-radius: 6px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 0.8rem;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.15s ease;
+    position: relative;
+}
+
+.week-card:hover {
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    transform: translateY(-1px);
+}
+
+.week-card-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #2c2c2c;
+}
+
+.week-card-tag {
+    font-size: 0.78rem;
+    color: #b5a898;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    margin-top: 0.15rem;
+}
+
+.week-card-reveal {
+    margin-top: 0.9rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid #f0ece6;
+    font-size: 0.97rem;
+    color: #555;
+    line-height: 1.65;
+    font-style: italic;
+}
+
+/* --- Overshare box --- */
+.overshare-box {
+    background: #fff9f2;
+    border-left: 3px solid #d4a96a;
+    border-radius: 4px;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #3a3028;
+    line-height: 1.7;
+    margin-top: 1rem;
+}
+
+/* --- Evening talks messages --- */
+.talk-message {
+    background: #f7f4f0;
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    margin-bottom: 0.7rem;
+    font-size: 0.98rem;
+    color: #4a4340;
+    line-height: 1.65;
+    border-left: 2px solid #c8b99a;
+}
+
+/* --- Future gallery cards --- */
+.future-card {
+    background: linear-gradient(135deg, #fff8f2 0%, #fdf5ec 100%);
+    border: 1px solid #ecdfc8;
+    border-radius: 8px;
+    padding: 1.3rem 1.5rem;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    color: #3a3028;
+    line-height: 1.65;
+    position: relative;
+}
+
+.future-card-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #e8d5b5;
+    font-weight: 600;
+    position: absolute;
+    top: 0.8rem;
+    right: 1.2rem;
+    line-height: 1;
+}
+
+/* --- Final message block --- */
+.final-message {
+    background: #1a1a1a;
+    color: #f5f0e8;
+    border-radius: 8px;
+    padding: 2.5rem 3rem;
+    margin-top: 1rem;
+}
+
+.final-message-line {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    line-height: 1.8;
+    margin-bottom: 0.4rem;
+}
+
+.final-message-line:first-child {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.final-message-small {
+    font-size: 0.88rem;
+    color: #8a8070;
+    margin-top: 1.5rem;
+    font-style: italic;
+    letter-spacing: 0.04em;
+}
+
+/* --- Enter gallery button override --- */
+.stButton > button {
+    background-color: #2c2c2c;
+    color: #f5f0e8;
+    border: none;
+    border-radius: 4px;
+    padding: 0.65rem 1.8rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.stButton > button:hover {
+    background-color: #4a4340;
+    color: #fff;
+}
+
+/* --- Exhibition number label (top corner) --- */
+.exhibit-number {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #bbb;
+    margin-bottom: 0.3rem;
+}

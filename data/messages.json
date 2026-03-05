@@ -1,0 +1,38 @@
+{
+  "overshare_messages": [
+    "Thanks for trusting me with your stories. All of them.",
+    "Our evening chats are genuinely one of the best parts of the day.",
+    "Oversharing is deeply underrated as a life skill.",
+    "You could turn your stories into a Netflix series. I'd watch every episode.",
+    "I love that you just... tell me things. It makes the flat feel like home.",
+    "The best conversations happen in the kitchen, apparently.",
+    "Some people keep a journal. You have me. I think that's better.",
+    "Your stories have genuinely made me think about things differently.",
+    "I appreciate that you never just say 'fine' when I ask how your day was.",
+    "The flat would be so much quieter — and much less interesting — without you.",
+    "You have a gift for turning everyday moments into stories worth telling.",
+    "Honestly? Keep oversharing. It's a feature, not a bug."
+  ],
+
+  "evening_talk_messages": [
+    "Some of the best moments in the flat are those random evening conversations.",
+    "I really enjoy hearing about your day — the good bits and the chaotic ones.",
+    "Thanks for listening to mine too. It helps more than you know.",
+    "There's something special about a flatmate you can actually talk to.",
+    "Our kitchen conversations deserve their own podcast.",
+    "The evenings here are warmer because of you.",
+    "It's rare to find someone you can talk to without running out of things to say.",
+    "I didn't expect moving in together to feel this easy. I'm glad it does."
+  ],
+
+  "week_messages": {
+    "week_1": "The very first kitchen conversation. You were unpacking. I made tea. We talked for an hour and I'm not sure what about, but it was good.",
+    "week_2": "Getting used to each other's rhythms. Finding the unspoken rules. It was surprisingly smooth.",
+    "week_3": "The first time one of us had a bad day and the other just... listened. That felt like something.",
+    "week_4": "Late night life discussions. The kind where you lose track of time entirely.",
+    "week_5": "We'd both had long weeks. We sat in the living room and complained about everything. It helped.",
+    "week_6": "The oversharing sessions began properly. I learned things. I shared things. No regrets.",
+    "week_7": "You were in the middle of job applications. I could tell it was weighing on you. I hope I was at least a little helpful.",
+    "week_8": "Two months in. The flat feels like home. I think a lot of that is you."
+  }
+}
