@@ -15,6 +15,43 @@ BASE_DIR   = pathlib.Path(__file__).parent
 DATA_DIR   = BASE_DIR / "data"
 ASSETS_DIR = BASE_DIR / "assets"
 
+# ── Password gate ─────────────────────────────────────────────────────────────
+
+def check_password() -> bool:
+    """
+    Returns True if the visitor has entered the correct password.
+    The password is read from .streamlit/secrets.toml so it never
+    lives in source code.
+    """
+    if st.session_state.get("authenticated"):
+        return True
+
+    # Centre the login form
+    _, col, _ = st.columns([1, 1.4, 1])
+    with col:
+        st.markdown(
+            '<h2 class="section-header" style="text-align:center; margin-bottom:0.2rem;">'
+            "The Exhibition</h2>",
+            unsafe_allow_html=True,
+        )
+        st.markdown(
+            '<p class="gallery-subtitle" style="text-align:center; margin-bottom:1.6rem;">'
+            "Private showing &nbsp;·&nbsp; entry by invitation</p>",
+            unsafe_allow_html=True,
+        )
+
+        pwd = st.text_input("Password", type="password", placeholder="enter to open the doors")
+
+        if st.button("Open the doors  →", use_container_width=True):
+            if pwd == st.secrets["password"]:
+                st.session_state["authenticated"] = True
+                st.rerun()
+            else:
+                st.error("That's not quite right. Try again.")
+
+    return False
+
+
 # ── Page / step registry ──────────────────────────────────────────────────────
 # Each step is a (key, room_label) pair. The renderer is looked up by key.
 STEPS = [
@@ -435,6 +472,10 @@ def main() -> None:
     )
 
     inject_css()
+
+    # Block the entire app until the correct password is entered
+    if not check_password():
+        st.stop()
 
     messages = load_messages()
     wishes   = load_wishes()
